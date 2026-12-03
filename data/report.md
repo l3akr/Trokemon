@@ -1,10 +1,10 @@
 # Rapport prix Cardmarket
 
-Généré : 2026-12-01T22:54:07.584Z (guide du 2026-12-01T02:41:16+0100)
+Généré : 2026-12-03T04:02:28.343Z (guide du 2026-12-02T02:40:58+0100)
 
-- Cartes associées : 18758
-- Cartes sans produit : 304
-- Dont associées par approximation (produits en trop) : 2065
+- Cartes associées : 18766
+- Cartes sans produit : 303
+- Dont associées par approximation (produits en trop) : 2071
 - Sets TCGdex associés : 160 / 221
 
 ## Sets non associés
@@ -18,12 +18,12 @@ Généré : 2026-12-01T22:54:07.584Z (guide du 2026-12-01T02:41:16+0100)
 - ex13 Holon Phantoms
 - ex15 Dragon Frontiers
 - pop5 POP Series 5
-- dp1 Diamond & Pearl
 - dpp DP Black Star Promos
+- dp1 Diamond & Pearl
 - dp2 Mysterious Treasures
 - pop6 POP Series 6
-- tk-dp-l DP trainer Kit (Lucario)
 - tk-dp-m DP trainer Kit (Manaphy)
+- tk-dp-l DP trainer Kit (Lucario)
 - dp3 Secret Wonders
 - dp4 Great Encounters
 - pop7 POP Series 7
@@ -53,8 +53,8 @@ Généré : 2026-12-01T22:54:07.584Z (guide du 2026-12-01T02:41:16+0100)
 - swsh11tg Lost Origin Trainer Gallery
 - swsh12tg Silver Tempest Trainer Gallery
 - swsh12.5gg Crown Zenith Galarian Gallery
-- A1 Genetic Apex
 - P-A Promos-A
+- A1 Genetic Apex
 - A1a Mythical Island
 - A2 Space-Time Smackdown
 - A2a Triumphant Light
@@ -438,7 +438,7 @@ Généré : 2026-12-01T22:54:07.584Z (guide du 2026-12-01T02:41:16+0100)
 - 2018sm McDonald's Collection 2018 ← expansion 2404 (score 1.00)
 - sm8 Lost Thunder ← expansion 2370 (score 0.97)
 - sm9 Team Up ← expansion 2407 (score 0.97)
-- det1 Detective Pikachu ← expansion 2438 (score 0.90)
+- det1 Detective Pikachu ← expansion 2438 (score 0.95)
 - sm10 Unbroken Bonds ← expansion 2437 (score 0.98)
 - sm11 Unified Minds ← expansion 2487 (score 1.00)
 - sma Hidden Fates Shiny Vault ← expansion 2514 (score 0.59)
@@ -456,8 +456,8 @@ Généré : 2026-12-01T22:54:07.584Z (guide du 2026-12-01T02:41:16+0100)
 - swsh5 Battle Styles ← expansion 3675 (score 0.99)
 - swsh6 Chilling Reign ← expansion 4174 (score 0.99)
 - swsh7 Evolving Skies ← expansion 4328 (score 0.99)
-- cel25cc Celebrations Classic Collection ← expansion 4346 (score 0.61)
 - cel25 Celebrations ← expansion 6348 (score 0.88)
+- cel25cc Celebrations Classic Collection ← expansion 4346 (score 0.61)
 - swsh8 Fusion Strike ← expansion 4382 (score 1.00)
 - swsh9 Brilliant Stars ← expansion 4434 (score 0.85)
 - swsh10 Astral Radiance ← expansion 4979 (score 0.88)
@@ -466,9 +466,9 @@ Généré : 2026-12-01T22:54:07.584Z (guide du 2026-12-01T02:41:16+0100)
 - swsh11 Lost Origin ← expansion 5093 (score 0.90)
 - swsh12 Silver Tempest ← expansion 5142 (score 0.89)
 - swsh12.5 Crown Zenith ← expansion 5201 (score 0.73)
+- svp SVP Black Star Promos ← expansion 5241 (score 0.98)
 - sve Scarlet & Violet Energy ← expansion 6697 (score 0.89)
 - sv01 Scarlet & Violet ← expansion 5223 (score 0.98)
-- svp SVP Black Star Promos ← expansion 5241 (score 0.98)
 - sv02 Paldea Evolved ← expansion 5318 (score 0.98)
 - 2023sv McDonald's Collection 2023 ← expansion 5430 (score 1.00)
 - sv03 Obsidian Flames ← expansion 5385 (score 0.99)
@@ -485,10 +485,10 @@ Généré : 2026-12-01T22:54:07.584Z (guide du 2026-12-01T02:41:16+0100)
 - sv08.5 Prismatic Evolutions ← expansion 5944 (score 0.97)
 - sv09 Journey Together ← expansion 6006 (score 0.99)
 - sv10 Destined Rivals ← expansion 6096 (score 1.00)
-- sv10.5w White Flare ← expansion 6135 (score 1.00)
 - sv10.5b Black Bolt ← expansion 6134 (score 0.98)
+- sv10.5w White Flare ← expansion 6135 (score 1.00)
 - mee Mega Evolution Energy ← expansion 5224 (score 0.50)
-- mep MEP Black Star Promos ← expansion 6232 (score 0.92)
+- mep MEP Black Star Promos ← expansion 6232 (score 0.97)
 - me01 Mega Evolution ← expansion 6209 (score 0.99)
 - me02 Phantasmal Flames ← expansion 6299 (score 1.00)
 - me02.5 Ascended Heroes ← expansion 6395 (score 0.99)
