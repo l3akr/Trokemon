@@ -1,10 +1,10 @@
 # Rapport prix Cardmarket
 
-Généré : 2026-12-16T00:34:15.288Z (guide du 2026-12-15T02:42:20+0100)
+Généré : 2026-12-16T15:30:24.058Z (guide du 2026-12-16T02:43:07+0100)
 
 - Cartes associées : 18766
 - Cartes sans produit : 303
-- Dont associées par approximation (produits en trop) : 2083
+- Dont associées par approximation (produits en trop) : 2087
 - Sets TCGdex associés : 160 / 221
 
 ## Sets non associés
