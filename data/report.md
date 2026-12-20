@@ -1,6 +1,6 @@
 # Rapport prix Cardmarket
 
-Généré : 2026-12-19T10:12:00.203Z (guide du 2026-12-19T02:44:36+0100)
+Généré : 2026-12-20T10:16:24.030Z (guide du 2026-12-20T02:41:23+0100)
 
 - Cartes associées : 18766
 - Cartes sans produit : 303
