@@ -1,6 +1,6 @@
 # Rapport prix Cardmarket
 
-Généré : 2026-12-21T12:04:31.591Z (guide du 2026-12-21T02:46:58+0100)
+Généré : 2026-12-22T11:51:06.578Z (guide du 2026-12-22T02:47:17+0100)
 
 - Cartes associées : 18766
 - Cartes sans produit : 303
@@ -488,7 +488,7 @@ Généré : 2026-12-21T12:04:31.591Z (guide du 2026-12-21T02:46:58+0100)
 - sv10.5b Black Bolt ← expansion 6134 (score 0.98)
 - sv10.5w White Flare ← expansion 6135 (score 1.00)
 - mee Mega Evolution Energy ← expansion 5224 (score 0.50)
-- mep MEP Black Star Promos ← expansion 6232 (score 0.97)
+- mep MEP Black Star Promos ← expansion 6232 (score 0.96)
 - me01 Mega Evolution ← expansion 6209 (score 0.99)
 - me02 Phantasmal Flames ← expansion 6299 (score 1.00)
 - me02.5 Ascended Heroes ← expansion 6395 (score 0.99)
